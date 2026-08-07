@@ -66,7 +66,7 @@ export default function CreateQuiz() {
               onChange={(e) =>
                 setQuiz((q) => ({ ...q, title: e.target.value }))
               }
-              placeholder="How well do you know Deepa?"
+              placeholder="How well do you know Deepak?"
             />
             <label className={styles.textarea}>
               A little intro (optional)
