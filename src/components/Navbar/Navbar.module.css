@@ -1,0 +1,53 @@
+.head {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--bg) 78%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.nav {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.logo {
+  font-size: 1.38rem;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+}
+.logo span {
+  color: var(--brand);
+}
+.links,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.links a {
+  font-weight: 650;
+  color: var(--muted);
+}
+.links a[class="active"] {
+  color: var(--brand);
+}
+@media (max-width: 560px) {
+  .links {
+    display: none;
+  }
+  .actions {
+    gap: 8px;
+  }
+  .actions button {
+    padding: 0.7rem;
+  }
+  .actions button:not(:first-child) {
+    font-size: 0;
+  }
+  .actions svg {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,12 @@
+.about {
+  max-width: 800px;
+}
+.about > div {
+  padding: 26px;
+  border-radius: 20px;
+  margin-top: 44px;
+}
+.about a {
+  color: var(--brand);
+  font-weight: 750;
+}

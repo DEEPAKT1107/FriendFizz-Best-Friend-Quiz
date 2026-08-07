@@ -1,0 +1,1 @@
+export { quizService } from "./quizService";

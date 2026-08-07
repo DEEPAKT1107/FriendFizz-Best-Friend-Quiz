@@ -1,0 +1,18 @@
+:root {
+  --brand: #6d5dfc;
+  --brand2: #b36bff;
+  --ink: #202036;
+  --muted: #696979;
+  --surface: rgba(255, 255, 255, 0.68);
+  --line: rgba(87, 76, 175, 0.14);
+  --bg: #f7f6ff;
+  --shadow: 0 18px 55px rgba(67, 52, 153, 0.13);
+}
+[data-theme="dark"] {
+  --ink: #f3f1ff;
+  --muted: #b7b3ca;
+  --surface: rgba(30, 28, 53, 0.75);
+  --line: rgba(214, 208, 255, 0.16);
+  --bg: #151324;
+  --shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+}

@@ -1,0 +1,25 @@
+.loader,
+.full {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  color: var(--muted);
+  padding: 40px;
+}
+.full {
+  min-height: 100vh;
+}
+.loader i,
+.full i {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #d9d4ff;
+  border-top-color: var(--brand);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

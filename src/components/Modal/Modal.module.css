@@ -1,0 +1,29 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: #100d2655;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.modal {
+  width: min(100%, 560px);
+  border-radius: 20px;
+  padding: 24px;
+}
+.modal header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.modal h2 {
+  margin: 0;
+}
+.modal button {
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  font-size: 1.2rem;
+}

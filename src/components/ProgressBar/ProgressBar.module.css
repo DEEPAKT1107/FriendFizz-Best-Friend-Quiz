@@ -1,0 +1,13 @@
+.track {
+  height: 9px;
+  background: #e5e1fa;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.track i {
+  height: 100%;
+  display: block;
+  background: linear-gradient(90deg, var(--brand), var(--brand2));
+  border-radius: inherit;
+  transition: width 0.35s;
+}

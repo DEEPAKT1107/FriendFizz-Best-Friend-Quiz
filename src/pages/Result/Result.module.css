@@ -1,0 +1,41 @@
+.page {
+  text-align: center;
+  max-width: 760px;
+}
+.answers {
+  margin: 36px 0;
+  text-align: left;
+  display: grid;
+  gap: 8px;
+}
+.answers article {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px;
+  border-radius: 13px;
+  background: var(--surface);
+  border-left: 4px solid;
+}
+.answers b {
+  width: 22px;
+}
+.answers div {
+  display: grid;
+  gap: 4px;
+}
+.answers span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.right {
+  border-color: #37a66d;
+}
+.wrong {
+  border-color: #e36578;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}

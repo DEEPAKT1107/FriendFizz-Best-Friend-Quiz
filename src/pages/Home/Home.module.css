@@ -1,0 +1,125 @@
+.hero {
+  padding: 92px 0 72px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 70px;
+}
+.hero h1 {
+  max-width: 650px;
+}
+.hero em {
+  font-style: normal;
+  background: linear-gradient(100deg, var(--brand), #ed66b6);
+  background-clip: text;
+  color: transparent;
+}
+.cta {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+.preview {
+  padding: 28px;
+  border-radius: 25px;
+  transform: rotate(4deg);
+}
+.preview span {
+  font-size: 0.72rem;
+  color: var(--brand);
+  font-weight: 900;
+  letter-spacing: 0.11em;
+}
+.preview h3 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+.preview div {
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 12px;
+  margin: 9px 0;
+  font-weight: 650;
+}
+.preview small {
+  color: var(--muted);
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+}
+.sectionTitle {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin: 8px 0 27px;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.features h3 {
+  margin: 14px 0 8px;
+}
+.features p,
+.faq p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+.icon {
+  font-size: 1.8rem;
+  color: var(--brand);
+}
+.steps {
+  padding: 54px 0;
+}
+.steps > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.steps article {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+.steps b {
+  font-size: 2rem;
+  color: var(--brand);
+}
+.steps p {
+  font-size: 1.15rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.faq {
+  max-width: 760px;
+}
+.faq h2 {
+  font-size: 2rem;
+  margin-top: 7px;
+}
+.faq details {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+.faq summary {
+  font-weight: 750;
+  cursor: pointer;
+}
+@media (max-width: 750px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 60px 0;
+    gap: 45px;
+  }
+  .preview {
+    max-width: 440px;
+    margin: auto;
+  }
+  .features,
+  .steps > div {
+    grid-template-columns: 1fr;
+  }
+  .features {
+    gap: 12px;
+  }
+}
